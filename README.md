@@ -1,4 +1,4 @@
-# Software Quality Engineering (SQA) Labs
+# Software Testing & Quality Assurance (SQA) Labs
 
 Welcome to my **Software Quality Engineering (SQA)** laboratory repository. This repository contains my practical lab assignments, exercises, and documentation completed during the course.
 
