@@ -1,6 +1,6 @@
 # Software Testing & Quality Assurance (SQA) Labs
 
-Welcome to my **Software Quality Engineering (SQA)** laboratory repository. This repository contains my practical lab assignments, exercises, and documentation completed during the course.
+Welcome to my SQA laboratory repository. This repository contains my practical lab assignments, exercises, and documentation completed during the course.
 
 The purpose of this repository is to maintain all laboratory work in one organized place and document my learning experience in software testing, quality assurance, and test automation using different tools and technologies.
 
