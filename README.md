@@ -25,7 +25,5 @@ The purpose of this repository is to maintain all laboratory work in one organiz
 | Lab 10 | Handling Alerts & Pop-ups | Handling JavaScript alerts, confirmation boxes, and prompt dialogs using Selenium WebDriver. |
 | Lab 11 | Waiting Mechanisms (Basic) | Implementing implicit and explicit waits to handle dynamically loaded web elements. |
 | Lab 12 | Taking Screenshots | Capturing browser screenshots, element screenshots, and automatic screenshots on test failures. |
-| Lab - | Lab Exercises & Practical Work | Refer to the Lab  folder for the completed exercises and submission files. |
-| Lab - | Lab Exercises & Practical Work | Refer to the Lab  folder for the completed exercises and submission files. |
-| Lab - | Lab Exercises & Practical Work | Refer to the Lab  folder for the completed exercises and submission files. |
+
 
